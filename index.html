@@ -3,18 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Right // Under | Official Site</title>
-    <!-- Clean Minimalist & Geometric Monospace Fonts -->
+    <title>Right // Under | Doritos, out now</title>
+    <meta name="description" content="Doritos, the new single from Right Under. Out now.">
+    <meta property="og:title" content="Right // Under | Doritos">
+    <meta property="og:description" content="The new single. Out now.">
+    <meta property="og:image" content="assets/doritos-cover.jpg">
+    <meta name="theme-color" content="#04061a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&family=Space+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;600&family=Space+Mono&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+    <!-- Atmosphere: blurred cover art, moon glow, film grain -->
+    <div class="atmosphere" aria-hidden="true">
+        <div class="atmo-cover"></div>
+        <div class="atmo-moon"></div>
+        <div class="atmo-vignette"></div>
+        <div class="atmo-grain"></div>
+    </div>
+
     <div class="site-wrapper">
-        
-        <!-- Header Section -->
+
         <header class="header">
             <div class="brand">
                 <h1 id="artist-name" class="logo">Right // Under</h1>
@@ -27,21 +38,36 @@
 
         <main class="content-flow">
 
-            <!-- Featured Track Section -->
-            <section id="hero" class="feature-card">
+            <section id="hero" class="release">
                 <div class="card-meta">
-                    <span class="meta-tag">01 / FEATURED TRACK</span>
+                    <span class="meta-tag">01 / NEW RELEASE</span>
+                    <span class="meta-tag meta-date">11.27.26</span>
                 </div>
-                
+
+                <div class="cover-wrap">
+                    <div class="cover-glow" aria-hidden="true"></div>
+                    <img class="cover" src="assets/doritos-cover.jpg" alt="Doritos cover art: a grainy blue moonlit forest" width="640" height="640">
+                </div>
+
+                <div class="release-info">
+                    <p class="release-kicker">NEW SINGLE &middot; OUT NOW</p>
+                    <h2 class="release-title">doritos</h2>
+                    <p class="release-artist">Right Under</p>
+
+                    <a class="listen-btn" href="https://open.spotify.com/track/513s9jZDJgn71iwJ3eMd4T" target="_blank" rel="noopener">
+                        <span class="listen-dot"></span> LISTEN ON SPOTIFY
+                    </a>
+                </div>
+
                 <div class="spotify-embed-container">
-                    <iframe 
-                        style="border-radius:12px" 
-                        src="https://open.spotify.com/embed/track/4mP0WmyOx8SMfKmMuKqhtA?utm_source=generator&theme=0" 
-                        width="100%" 
-                        height="152" 
-                        frameBorder="0" 
-                        allowfullscreen="" 
-                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                    <iframe
+                        title="Spotify player: Doritos by Right Under"
+                        src="https://open.spotify.com/embed/track/513s9jZDJgn71iwJ3eMd4T?utm_source=generator&theme=0"
+                        width="100%"
+                        height="152"
+                        frameBorder="0"
+                        allowfullscreen=""
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                         loading="lazy">
                     </iframe>
                 </div>
@@ -49,7 +75,6 @@
 
         </main>
 
-        <!-- Footer -->
         <footer class="footer">
             <p class="credit">PRODUCED & CREATED BY <span class="credit-name">NATHAN SALGADO</span></p>
             <p class="contact"><a href="mailto:rightunder@pm.me" class="contact-link">RIGHTUNDER@PM.ME</a></p>

@@ -1,28 +1,17 @@
-// Get the album and track lists
-const albumList = document.getElementById('album-list');
-const trackList = document.getElementById('track-list');
+// Subtle parallax: the cover tilts slightly toward the cursor.
+const cover = document.querySelector('.cover');
+const wrap = document.querySelector('.cover-wrap');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Add album list items
-albumList.innerHTML = `
-  <li><a href="#">Album 1</a></li>
-  <li><a href="#">Album 2</a></li>
-  <li><a href="#">Album 3</a></li>
-`;
+if (cover && wrap && !reduceMotion) {
+  wrap.addEventListener('mousemove', (e) => {
+    const r = wrap.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    cover.style.transform = `perspective(900px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg) scale(1.015)`;
+  });
 
-// Add track list items
-trackList.innerHTML = `
-  <li><a href="#">Track 1</a></li>
-  <li><a href="#">Track 2</a></li>
-  <li><a href="#">Track 3</a></li>
-`;
-
-// Add event listeners for album and track clicks
-albumList.addEventListener('click', (e) => {
-  // Handle album click
-  console.log('Album clicked:', e.target.textContent);
-});
-
-trackList.addEventListener('click', (e) => {
-  // Handle track click
-  console.log('Track clicked:', e.target.textContent);
-});
+  wrap.addEventListener('mouseleave', () => {
+    cover.style.transform = '';
+  });
+}
